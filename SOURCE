@@ -1,0 +1,14 @@
+# SOURCE
+
+本仓库的 Remotion 流程、起步项目、设计种子和自查脚本，来自：
+
+- 仓库：https://github.com/8533502-dev/deepseek-opus-motion-skill
+- 作者：阿宁Neo
+- 许可证：MIT
+- 基线提交：dd0e05264a6cd7ad714c0899e17157584290bad4
+- 提交时间：2026-10-22 22:18:43 +08:00（Asia/Shanghai）
+- 提交说明：Add designed hero banner, side-by-side GIF and comparison cards
+
+导演规则（机位写成值、铺垫—转折—落地、节奏有计划、导演/叙事评委、不要默认成会动的海报）来自此前已通过的融合修订，已改写入 `vibe-motion/SKILL.md`。本仓库只做 Remotion 单线，不含 WebGL / 光线步进出片线。
+
+再分发时须保留上游版权声明与本文件。
