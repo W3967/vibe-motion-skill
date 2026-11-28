@@ -1,4 +1,4 @@
-验收提示词，可直接粘贴给已安装 /vibe-motion 的 DeepSeek Harness。走 Remotion（React + SVG）单线，不要改走 WebGL、光线步进或写实 3D。
+验收提示词，可直接粘贴给已安装 vibe-motion 的工具。走 Remotion（React + SVG）单线，不要改走 WebGL、光线步进或写实 3D。
 
 做一个 15 秒的设计大会开场短片，大会名叫 FORM 2026，主题是 “Shape follows meaning”。用 Remotion（React + SVG）制作，1920×1080，60 fps。
 
